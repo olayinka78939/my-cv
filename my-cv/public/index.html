@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Olayinka Hazeez — Senior DevOps Engineer | Cloud Platforms &amp; CI/CD</title>
+  <meta name="description" content="CV Portfolio for Olayinka Hazeez, Senior DevOps Engineer specializing in Azure AKS, Terraform, GitLab CI/CD, Azure DevOps, Kubernetes, and UK Gov DDaT Platform Engineering." />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <header class="site-header" id="top">
+    <nav class="nav-shell container" aria-label="Primary Navigation">
+      <a href="#hero" class="brand">
+        <span class="brand-badge">OH</span>
+        <span class="brand-text">
+          <strong>Olayinka Hazeez</strong>
+          <small>Senior DevOps Engineer</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link">Profile</a></li>
+          <li><a href="#competencies" class="nav-link">Competencies</a></li>
+          <li><a href="#timeline" class="nav-link">Timeline</a></li>
+          <li><a href="#showcase" class="nav-link">Architecture</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button type="button" class="icon-btn" id="themeToggle" title="Switch light / dark theme" aria-label="Toggle color theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+          <a href="/download/cv" class="btn btn-primary btn-sm">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            Download CV
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section (Titan Folio + Figma Split) -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span id="heroAvailability">Open to Senior DevOps &amp; Platform Engineering Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Building <span class="gradient-text">Resilient Cloud Platforms</span> &amp; Developer Enablement
+          </h1>
+
+          <p class="hero-subtitle" id="heroRole">
+            Senior DevOps Engineer | Cloud Platforms, Development Enablement &amp; CI/CD Automation
+          </p>
+
+          <p class="hero-meta">
+            <span id="heroLocation">Luton, United Kingdom</span>
+          </p>
+
+          <div class="hero-cta">
+            <a href="/download/cv" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Download CV (.docx)
+            </a>
+            <button type="button" class="btn btn-glass" id="printCvBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                <rect x="6" y="14" width="12" height="8"></rect>
+              </svg>
+              Print / Save PDF
+            </button>
+            <a href="#contact" class="btn btn-outline">Get in Touch</a>
+          </div>
+
+          <div class="social-strip" id="socialStrip">
+            <a href="https://www.linkedin.com/in/olayinka-hazeez-414427114" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/olayinka789" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+              </svg>
+              GitHub
+            </a>
+            <a href="mailto:hazeezkehinde@yahoo.com" class="social-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              hazeezkehinde@yahoo.com
+            </a>
+          </div>
+        </div>
+
+        <!-- Figma Bento Telemetry Card -->
+        <aside class="hero-card glass-card reveal" aria-label="Platform Engineering Snapshot">
+          <div class="terminal-bar">
+            <div class="terminal-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="terminal-title">platform-status.aks.prod</span>
+            <span class="badge-live">LIVE</span>
+          </div>
+
+          <div class="terminal-body">
+            <div class="cmd-line">
+              <span class="prompt">$</span>
+              <span>terraform plan -var-file=prod.tfvars</span>
+            </div>
+            <div class="cmd-out">
+              <span class="ok">&#10003;</span> Modular Azure IaC verified &bull; Remote state locked &bull; 0 policy violations
+            </div>
+
+            <div class="cmd-line">
+              <span class="prompt">$</span>
+              <span>kubectl get deployment -n enablement-platform</span>
+            </div>
+            <div class="cmd-out">
+              <span class="ok">&#10003;</span> AKS + Helm + RBAC + HPA healthy &bull; <strong>99.95% SLA</strong>
+            </div>
+
+            <div class="telemetry-grid">
+              <div class="telemetry-item">
+                <span class="telemetry-label">Provisioning Lead Time</span>
+                <strong class="telemetry-value">-60% (&lt;30m)</strong>
+              </div>
+              <div class="telemetry-item">
+                <span class="telemetry-label">MTTR Improvement</span>
+                <strong class="telemetry-value">45% Faster</strong>
+              </div>
+              <div class="telemetry-item">
+                <span class="telemetry-label">Security Deficiencies</span>
+                <strong class="telemetry-value">0 Critical</strong>
+              </div>
+              <div class="telemetry-item">
+                <span class="telemetry-label">Squads Enabled</span>
+                <strong class="telemetry-value">12+ Teams</strong>
+              </div>
+            </div>
+
+            <div class="stack-pills">
+              <span>Azure AKS</span>
+              <span>Terraform</span>
+              <span>GitLab CI</span>
+              <span>Azure DevOps</span>
+              <span>Docker</span>
+              <span>ELK / Monitor</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- KPI Strip -->
+      <div class="container">
+        <div class="kpi-strip glass-card reveal" id="kpiStrip"></div>
+      </div>
+    </section>
+
+    <!-- Professional Profile -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Professional Profile</span>
+          <h2>Engineering Excellence Aligned with UK Gov DDaT</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card about-prose reveal" id="aboutProse"></div>
+
+          <div class="glass-card about-highlights reveal">
+            <h3>Core Delivery Focus</h3>
+            <ul class="check-list">
+              <li>Self-service developer platforms supporting <strong>100+ engineers</strong> across <strong>12+ delivery teams</strong>.</li>
+              <li>Modular Terraform IaC with pre-flight linting, policy-as-code, and remote state locking.</li>
+              <li>Multi-stage YAML CI/CD pipelines across Azure DevOps, GitLab CI/CD, and Jenkins.</li>
+              <li>Production Kubernetes (AKS) operations: Helm, RBAC, Ingress, HPA, and Private Endpoints.</li>
+              <li>Full-stack observability with Azure Monitor, Application Insights, Log Analytics, Prometheus, Grafana &amp; ELK.</li>
+              <li>Empathetic line management &amp; mentorship of junior engineers into independent contributors.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Competencies & DDaT Skills -->
+    <section id="competencies" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Key Technical Skills &amp; DDaT Competencies</span>
+          <h2>Cloud, Automation &amp; Security Capabilities</h2>
+          <p class="section-desc">Seven core capability pillars covering platform engineering, multi-cloud Kubernetes, IaC, CI/CD, observability, DevSecOps, and leadership.</p>
+        </div>
+
+        <div class="competencies-grid" id="competenciesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Filterable Timeline (Titan Folio Signature) -->
+    <section id="timeline" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Career &amp; Academic Journey</span>
+          <h2>Interactive Experience &amp; Education Timeline</h2>
+          <p class="section-desc">Filter across professional engineering roles and academic qualifications.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Timeline Filter">
+          <button type="button" class="filter-btn active" data-timeline-filter="all">All</button>
+          <button type="button" class="filter-btn" data-timeline-filter="experience">Experience</button>
+          <button type="button" class="filter-btn" data-timeline-filter="education">Education</button>
+        </div>
+
+        <div class="timeline-list" id="timelineList"></div>
+      </div>
+    </section>
+
+    <!-- Architecture & Platform Showcase -->
+    <section id="showcase" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Platform Case Studies</span>
+          <h2>Production Architecture &amp; Enablement Showcase</h2>
+          <p class="section-desc">Real-world DevOps platforms, CI/CD meshes, and security controls delivered across enterprise and hybrid environments.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Showcase Filter">
+          <button type="button" class="filter-btn active" data-showcase-filter="all">All</button>
+          <button type="button" class="filter-btn" data-showcase-filter="platform">Platform &amp; IaC</button>
+          <button type="button" class="filter-btn" data-showcase-filter="cicd">CI/CD &amp; Kubernetes</button>
+          <button type="button" class="filter-btn" data-showcase-filter="observability">Observability &amp; Security</button>
+        </div>
+
+        <div class="showcase-grid" id="showcaseGrid"></div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Let's Connect</span>
+          <h2>Available for Senior DevOps &amp; Platform Roles</h2>
+          <p class="section-desc">Based in Luton, United Kingdom.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="glass-card contact-info reveal">
+            <h3>Direct Contact</h3>
+            <p class="contact-intro">Reach out directly regarding Senior DevOps, Platform Engineering, or Cloud Security opportunities, or send a message using the form.</p>
+
+            <div class="contact-items">
+              <div class="contact-item">
+                <span class="contact-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <small>Location</small>
+                  <strong>Luton, United Kingdom</strong>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <small>Email</small>
+                  <a href="mailto:hazeezkehinde@yahoo.com">hazeezkehinde@yahoo.com</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <small>LinkedIn &amp; GitHub</small>
+                  <div class="inline-links">
+                    <a href="https://www.linkedin.com/in/olayinka-hazeez-414427114" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <span>&bull;</span>
+                    <a href="https://github.com/olayinka789" target="_blank" rel="noopener noreferrer">GitHub</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="glass-card contact-form reveal" id="contactForm" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form-row">
+              <label for="contactName">Your Name</label>
+              <input id="contactName" name="name" type="text" required minlength="2" maxlength="120" placeholder="Jane Doe" />
+            </div>
+            <div class="form-row">
+              <label for="contactEmail">Email Address</label>
+              <input id="contactEmail" name="email" type="email" required maxlength="160" placeholder="jane@company.co.uk" />
+            </div>
+            <div class="form-row">
+              <label for="contactSubject">Subject</label>
+              <input id="contactSubject" name="subject" type="text" maxlength="160" placeholder="Senior DevOps Engineer Opportunity" />
+            </div>
+            <div class="form-row">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" rows="4" required minlength="10" maxlength="2500" placeholder="Share role details, interview availability, or platform challenges..."></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" id="contactSubmitBtn">Send Message</button>
+              <span class="form-status" id="contactStatus" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-shell">
+      <p>&copy; <span id="footerYear"></span> Olayinka Hazeez &bull; Senior DevOps Engineer</p>
+    </div>
+  </footer>
+
+  <!-- Architecture Detail Modal -->
+  <div class="modal-backdrop" id="showcaseModal" hidden>
+    <div class="modal-card glass-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close details">&times;</button>
+      <span class="modal-badge" id="modalMetric"></span>
+      <h3 id="modalTitle"></h3>
+      <p class="modal-subtitle" id="modalSubtitle"></p>
+      <p class="modal-summary" id="modalSummary"></p>
+      <h4>Architecture &amp; Delivery Highlights</h4>
+      <ul class="check-list" id="modalList"></ul>
+      <div class="tag-list" id="modalTags"></div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

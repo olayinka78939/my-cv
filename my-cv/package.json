@@ -1,0 +1,15 @@
+{
+  "name": "olayinka-hazeez-cv-portfolio",
+  "version": "1.0.0",
+  "description": "Dockerized CV portfolio web application for Olayinka Hazeez, Senior DevOps Engineer, inspired by Tooplate Titan Folio and Figma glassmorphic design.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "author": "Olayinka Hazeez",
+  "license": "MIT"
+}
